@@ -1,0 +1,14 @@
+.header .logo, .header-nav-link { color: #2e2f42; }
+.header-nav-link { font-weight: 500; line-height: 1.5; letter-spacing: 0.02em; }
+.header-contacts { font-style: normal; }
+.header-contact-link { line-height: 1.5; letter-spacing: 0.02em; }
+.header .logo:hover, .header .logo:focus,
+.header-nav-link:hover, .header-nav-link:focus,
+.header-contact-link:hover, .header-contact-link:focus { color: #404bbf; }
+.header { border-bottom: 1px solid #e7e9fc; }
+.header .container { display: flex; align-items: center; }
+.header-nav { margin-left: 76px; }
+.header-nav-list, .header-contact-list { display: flex; align-items: center; gap: 40px; }
+.header-contacts { margin-left: auto; }
+.header .logo { line-height: 1.33; }
+.header-nav-link, .header-contact-link { display: block; padding-block: 24px; }

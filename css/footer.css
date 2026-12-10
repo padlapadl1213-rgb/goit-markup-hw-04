@@ -1,0 +1,6 @@
+.footer { background-color: #2e2f42; color: #f4f4fd; }
+.footer .logo:hover, .footer .logo:focus { color: #a9b4ff; }
+.footer .logo { line-height: 1.33; }
+.footer { padding-block: 100px; }
+.footer .logo { display: inline-block; margin-bottom: 16px; }
+.footer-copy { max-width: 264px; }
