@@ -26,7 +26,10 @@
 .footer .container {
   display: flex;
   align-items: flex-start;
-  gap: 120px;
+}
+
+.footer .container > :first-child {
+  margin-right: 120px;
 }
 
 .footer-social-title {
